@@ -1,1 +1,1 @@
-[cepstrum](https://github.com/etfovac/cepstrum) is maintained by [etfovac](https://github.com/etfovac).
+[pitch](https://github.com/etfovac/pitch) is maintained by [etfovac](https://github.com/etfovac).
